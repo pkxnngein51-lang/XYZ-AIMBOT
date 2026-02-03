@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<title>FF PANEL</title>
+<style>
+body{
+  background:#000;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+  font-family:Arial;
+}
+.panel{
+  width:320px;
+  background:#0a0a0a;
+  border-radius:16px;
+  box-shadow:0 0 25px red;
+  padding:20px;
+}
+h2{
+  color:red;
+  text-align:center;
+}
+.toggle{
+  margin:15px 0;
+  padding:12px;
+  border-radius:12px;
+  background:#111;
+  color:#fff;
+  display:flex;
+  justify-content:space-between;
+  cursor:pointer;
+  box-shadow:0 0 10px rgba(255,0,0,.5);
+}
+.toggle.active{
+  background:red;
+}
+</style>
+</head>
+<body>
+
+<audio id="onSound" src="https://assets.mixkit.co/sfx/preview/mixkit-game-power-up-3164.mp3"></audio>
+
+<div class="panel">
+  <h2>🔥 FF PANEL</h2>
+
+  <div class="toggle" onclick="toggle(this)">
+    AIM ASSIST
+  </div>
+
+  <div class="toggle" onclick="toggle(this)">
+    HEAD LOCK
+  </div>
+
+  <div class="toggle" onclick="toggle(this)">
+    SENS BOOST
+  </div>
+</div>
+
+<script>
+document.getElementById("onSound").play();
+
+function toggle(el){
+  el.classList.toggle("active");
+}
+</script>
+
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<title>Join Discord</title>
+<style>
+body{
+  background:#000;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+  font-family:Arial;
+}
+.discord-btn{
+  padding:18px 40px;
+  font-size:22px;
+  color:#fff;
+  text-decoration:none;
+  border-radius:50px;
+  background:linear-gradient(90deg,#5865F2,#8b5cf6);
+  box-shadow:0 0 25px #5865F2;
+  transition:.3s;
+}
+.discord-btn:hover{
+  box-shadow:0 0 40px #8b5cf6;
+  transform:scale(1.08);
+}
+</style>
+</head>
+<body>
+
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<title>Floating Discord</title>
+<style>
+body{
+  background:#000;
+  height:200vh;
+  font-family:Arial;
+}
+
+/* ปุ่มลอย */
+.floating-discord{
+  position:fixed;
+  right:20px;
+  bottom:20px;
+  padding:16px 22px;
+  background:linear-gradient(135deg,#5865F2,#8b5cf6);
+  color:#fff;
+  text-decoration:none;
+  border-radius:50px;
+  box-shadow:0 0 25px #5865F2;
+  font-size:18px;
+  animation:float 2.5s ease-in-out infinite;
+  z-index:9999;
+}
+
+/* เอฟเฟกต์ลอย */
+@keyframes float{
+  0%{transform:translateY(0)}
+  50%{transform:translateY(-10px)}
+  100%{transform:translateY(0)}
+}
+
+.floating-discord:hover{
+  box-shadow:0 0 40px #8b5cf6;
+}
+</style>
+</head>
+<body>
+
+<a class="floating-discord"
+   href="https://discord.gg/JEwrdKPGBA"
+   target="_blank">
+💬 JOIN DISCORD
+</a>
+
+</body>
+</html>
+
+<audio id="click" src="https://assets.mixkit.co/sfx/preview/mixkit-game-click-1114.wav"></audio>
+
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<title>XAFF LINKS</title>
+<style>
+body{
+  margin:0;
+  background:#000;
+  color:#fff;
+  font-family:Arial;
+  height:100vh;
+}
+.center{
+  position:absolute;
+  top:50%;
+  left:50%;
+  transform:translate(-50%,-50%);
+  transition:opacity .4s, transform .4s;
+}
+.hide{
+  opacity:0;
+  transform:scale(0.8);
+  pointer-events:none;
+}
+.yt{
+  padding:20px 50px;
+  font-size:24px;
+  border-radius:16px;
+  text-decoration:none;
+  color:#fff;
+  background:linear-gradient(90deg,#ff0000,#ff5e5e);
+  box-shadow:0 0 35px red;
+}
+.discord-float{
+  position:fixed;
+  right:20px;
+  bottom:20px;
+  padding:15px 24px;
+  border-radius:50px;
+  background:linear-gradient(135deg,#5865F2,#8b5cf6);
+  color:#fff;
+  text-decoration:none;
+}
+</style>
+</head>
+<body>
+
+<div class="center" id="main">
+  <h1>🔥 XAFF FF</h1>
+  <a class="yt" href="#" onclick="goYT()">▶️ SUBSCRIBE</a>
+</div>
+
+<a class="discord-float" href="https://discord.gg/JEwrdKPGBA" target="_blank">
+💬 DISCORD
+</a>
+
+<script>
+function goYT(){
+  document.getElementById("main").classList.add("hide");
+  setTimeout(()=>{
+    window.location.href="https://www.youtube.com/@XAFF-b7k";
+  },400);
+}
+</script>
+
+</body>
+</html>
